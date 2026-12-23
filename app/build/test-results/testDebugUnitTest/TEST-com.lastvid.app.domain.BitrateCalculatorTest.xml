@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.lastvid.app.domain.BitrateCalculatorTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-23T14:00:16.345Z" hostname="DESKTOP-MR6C907" time="0.043">
+  <properties/>
+  <testcase name="no servers enabled returns warning message" classname="com.lastvid.app.domain.BitrateCalculatorTest" time="0.035"/>
+  <testcase name="single uguu server 10 min unmuted vs muted fits limit" classname="com.lastvid.app.domain.BitrateCalculatorTest" time="0.0"/>
+  <testcase name="manual override above limit triggers exceedsLimit warning" classname="com.lastvid.app.domain.BitrateCalculatorTest" time="0.006"/>
+  <testcase name="multiple servers selects smallest as bottleneck" classname="com.lastvid.app.domain.BitrateCalculatorTest" time="0.001"/>
+  <testcase name="short clip on large server is capped by quality ceiling" classname="com.lastvid.app.domain.BitrateCalculatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

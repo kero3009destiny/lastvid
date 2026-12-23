@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.lastvid.app.recorder.EncoderConfigPlannerTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-23T14:00:17.002Z" hostname="DESKTOP-MR6C907" time="0.003">
+  <properties/>
+  <testcase name="closed loop controller recovers upward without exceeding target" classname="com.lastvid.app.recorder.EncoderConfigPlannerTest" time="0.002"/>
+  <testcase name="closed loop controller does not thrash within tolerance" classname="com.lastvid.app.recorder.EncoderConfigPlannerTest" time="0.0"/>
+  <testcase name="chooseIFrameIntervalSeconds adapts to bits per pixel" classname="com.lastvid.app.recorder.EncoderConfigPlannerTest" time="0.0"/>
+  <testcase name="closed loop controller throttles down when encoder emits 2488 kbps for 425 kbps target" classname="com.lastvid.app.recorder.EncoderConfigPlannerTest" time="0.001"/>
+  <testcase name="chooseBitrateMode selects CBR_FD on API 31+ for low bpp when supported" classname="com.lastvid.app.recorder.EncoderConfigPlannerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.lastvid.app.network.VideoUploaderTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-23T14:00:16.413Z" hostname="DESKTOP-MR6C907" time="0.558">
+  <properties/>
+  <testcase name="catbox sends reqtype fileupload and optional userhash" classname="com.lastvid.app.network.VideoUploaderTest" time="0.489"/>
+  <testcase name="temp sh uses file field and parses plaintext url" classname="com.lastvid.app.network.VideoUploaderTest" time="0.011"/>
+  <testcase name="uguu pomf plaintext url response is accepted" classname="com.lastvid.app.network.VideoUploaderTest" time="0.009"/>
+  <testcase name="uguu pomf json response uploads with files array field and parses url" classname="com.lastvid.app.network.VideoUploaderTest" time="0.033"/>
+  <testcase name="http 413 and json success false return failure" classname="com.lastvid.app.network.VideoUploaderTest" time="0.015"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

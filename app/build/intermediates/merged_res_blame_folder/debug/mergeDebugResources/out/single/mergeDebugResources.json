@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.lastvid.app-debug-57:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.lastvid.app-main-59:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.lastvid.app-debug-57:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.lastvid.app-main-59:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.lastvid.app-debug-57:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.lastvid.app-main-59:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.lastvid.app-debug-57:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.lastvid.app-main-59:/drawable/ic_launcher_background.xml"
+    }
+]

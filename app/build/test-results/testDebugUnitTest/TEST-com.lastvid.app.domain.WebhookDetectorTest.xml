@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.lastvid.app.domain.WebhookDetectorTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-23T14:00:16.392Z" hostname="DESKTOP-MR6C907" time="0.012">
+  <properties/>
+  <testcase name="detects valid discord webhook URLs" classname="com.lastvid.app.domain.WebhookDetectorTest" time="0.012"/>
+  <testcase name="rejects non-discord URLs" classname="com.lastvid.app.domain.WebhookDetectorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
